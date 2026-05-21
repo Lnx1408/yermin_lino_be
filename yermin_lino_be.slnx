@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="yermin_lino_be/yermin_lino_be.csproj" />
+  <Folder Name="/src/">
+    <Project Path="yermin_lino_be.API/yermin_lino_be.API.csproj" />
+  </Folder>
+  <Folder Name="/test/" />
 </Solution>
